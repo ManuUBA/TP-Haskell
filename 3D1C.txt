@@ -1,9 +1,0 @@
-### Para entregar el TP, sólo un integrante del grupo debe completar este archivo y subirlo al campus
-Nombre de grupo: {3D1C}
-repositorio: {https://gitlab.com/atmg1/tp_3d1c}
-commit: {069402c97dd54d359fa2918359b843331e58e0a6}
-Integrante1: { 46.580.884,Selen Oliveros Manuel}
-Integrante2: { 47.627.187,Gallia Mateo}
-Integrante3: { 46.290.136,Huarte Garcia Patricio}
-Integrante4: { 96.037.442,Santos Jerusalém Lucas Dos}
-Integrantes que abandonaron la materia: {}
